@@ -1,0 +1,6 @@
+{
+  "name": "HumasHub",
+  "description": "Aplikasi web untuk tim humas dengan fitur Analisis Pengaruh Influencer, manajemen KOL, agenda event, dan pemantauan krisis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
